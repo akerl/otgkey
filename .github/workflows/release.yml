@@ -15,8 +15,6 @@ jobs:
     steps:
     - name: Run base CI
       uses: akerl/.github/actions/base-golang@main
-      with:
-        gpg_key: ${{ secrets.GPG_PRIVATE_KEY }}
     - name: Release
       if: startsWith(github.ref, 'refs/tags/')
       run: make release
