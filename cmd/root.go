@@ -1,3 +1,4 @@
+// Package cmd defines the CLI structure
 package cmd
 
 import (

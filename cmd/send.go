@@ -1,7 +1,7 @@
 package cmd
 
 import (
-	"fmt"
+	"errors"
 
 	"github.com/spf13/cobra"
 
@@ -17,7 +17,7 @@ func sendRunner(cmd *cobra.Command, args []string) error {
 	}
 
 	if len(args) == 0 {
-		return fmt.Errorf("no input provided")
+		return errors.New("no input provided")
 	}
 
 	d := keyboard.NewDevice(path)

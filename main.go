@@ -1,3 +1,4 @@
+// otgkey sends keypresses for use as a USB OTG gadget
 package main
 
 import (
